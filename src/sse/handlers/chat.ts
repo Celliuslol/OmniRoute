@@ -44,7 +44,7 @@ import {
   safeLogEvents,
   withSessionHeader,
 } from "./chatHelpers";
-
+import { getSettings } from "@/lib/localDb";
 // Pipeline integration — wired modules
 import { classify429FromError, type FailureKind } from "@/shared/utils/classify429";
 import { resolveUseUpstream429BreakerHints } from "@/shared/utils/providerHints";
