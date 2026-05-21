@@ -12,9 +12,11 @@ npm run build
 npm run start
 
 ## Fix it commands
+    Remove-Item -Recurse -Force node_modules
 
-taskkill /f /im node.exe
-Remove-Item -Recurse -Force node_modules
+##      ghost node process
+        Get-Process node -ErrorAction SilentlyContinue | Stop-Process -Force 
+        taskkill /f /im node.exe
 
 ## Electron
 
