@@ -90,7 +90,7 @@ export class PekpikKeyPool {
     }
   }
 
-  /** Get all active keys for a model. */
+  /** Get all active keys for model. */
   getKeysForModel(model: string): PekpikKeyEntry[] {
     this.ensureHydrated();
     const keys = this.poolByModel.get(model);
@@ -104,7 +104,7 @@ export class PekpikKeyPool {
     );
   }
 
-  /** Select best key for a model using round-robin. Returns null if none available. */
+  /** Select best key for model using round-robin. Returns null if none available. */
   selectBestKey(model: string): PekpikKeyEntry | null {
     const available = this.getKeysForModel(model);
     if (available.length === 0) return null;
@@ -122,7 +122,7 @@ export class PekpikKeyPool {
     return selected;
   }
 
-  /** Mark a key as successfully used. */
+  /** Mark key as successfully used. */
   markKeySuccess(apiKey: string): void {
     const entry = this.keyByApiKey.get(apiKey);
     if (!entry) return;
@@ -140,7 +140,7 @@ export class PekpikKeyPool {
     updatePekpikKeyUsage(entry.id, true);
   }
 
-  /** Mark a key as failed with specific error. */
+  /** Mark key as failed with specific error. */
   markKeyFailed(apiKey: string, error: string): void {
     const entry = this.keyByApiKey.get(apiKey);
     if (!entry) return;

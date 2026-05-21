@@ -49,7 +49,7 @@ export function getActivePekpikKeys(): PekpikKeyRow[] {
   return rows.map((r: any) => rowToCamel<PekpikKeyRow>(r));
 }
 
-/** Return active keys for a specific model. */
+/** Return active keys for specific model. */
 export function getPekpikKeysForModel(model: string): PekpikKeyRow[] {
   const db = getDbInstance();
   const rows = db.prepare(
@@ -58,7 +58,7 @@ export function getPekpikKeysForModel(model: string): PekpikKeyRow[] {
   return rows.map((r: any) => rowToCamel<PekpikKeyRow>(r));
 }
 
-/** Insert or update a key entry. */
+/** Insert or update key entry. */
 export function upsertPekpikKey(entry: {
   apiKey: string;
   model: string;
@@ -113,7 +113,7 @@ export function updatePekpikKeyStatus(
   `).run(status, lastError ?? null, id);
 }
 
-/** Update key usage stats after a request. */
+/** Update key usage stats after request. */
 export function updatePekpikKeyUsage(id: number, success: boolean): void {
   const db = getDbInstance();
   if (success) {

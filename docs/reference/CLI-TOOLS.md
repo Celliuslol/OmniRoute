@@ -155,11 +155,11 @@ Add to `~/.bashrc` (or `~/.zshrc`), then run `source ~/.bashrc`:
 ```bash
 # OmniRoute Universal Endpoint
 export OPENAI_BASE_URL="http://localhost:20128/v1"
-export OPENAI_API_KEY="sk-your-omniroute-key"
+export OPENAI_API_KEY="sk-ef1d7d97ade794a6-f3f92b-50f68d97"
 export ANTHROPIC_BASE_URL="http://localhost:20128"
-export ANTHROPIC_AUTH_TOKEN="sk-your-omniroute-key"
+export ANTHROPIC_AUTH_TOKEN="sk-ef1d7d97ade794a6-f3f92b-50f68d97"
 export GEMINI_BASE_URL="http://localhost:20128/v1"
-export GEMINI_API_KEY="sk-your-omniroute-key"
+export GEMINI_API_KEY="sk-ef1d7d97ade794a6-f3f92b-50f68d97"
 ```
 
 > For a **remote server** replace `localhost:20128` with the server IP or domain,
@@ -177,7 +177,7 @@ mkdir -p ~/.claude && cat > ~/.claude/settings.json << EOF
 {
   "env": {
     "ANTHROPIC_BASE_URL": "http://localhost:20128",
-    "ANTHROPIC_AUTH_TOKEN": "sk-your-omniroute-key"
+    "ANTHROPIC_AUTH_TOKEN": "sk-ef1d7d97ade794a6-f3f92b-50f68d97"
   }
 }
 EOF
@@ -194,7 +194,7 @@ Use the unified Anthropic gateway root for Claude Code. Do not append `/v1` here
 ```bash
 mkdir -p ~/.codex && cat > ~/.codex/config.yaml << EOF
 model: auto
-apiKey: sk-your-omniroute-key
+apiKey: sk-ef1d7d97ade794a6-f3f92b-50f68d97
 apiBaseUrl: http://localhost:20128/v1
 EOF
 ```
@@ -215,7 +215,7 @@ mkdir -p ~/.config/opencode && cat > ~/.config/opencode/opencode.json << EOF
       "name": "OmniRoute",
       "options": {
         "baseURL": "http://localhost:20128/v1",
-        "apiKey": "sk-your-omniroute-key"
+        "apiKey": "sk-ef1d7d97ade794a6-f3f92b-50f68d97"
       },
       "models": {
         "claude-sonnet-4-5": { "name": "claude-sonnet-4-5" },
@@ -244,7 +244,7 @@ mkdir -p ~/.cline/data && cat > ~/.cline/data/globalState.json << EOF
 {
   "apiProvider": "openai",
   "openAiBaseUrl": "http://localhost:20128/v1",
-  "openAiApiKey": "sk-your-omniroute-key"
+  "openAiApiKey": "sk-ef1d7d97ade794a6-f3f92b-50f68d97"
 }
 EOF
 ```
@@ -261,7 +261,7 @@ Or use the OmniRoute dashboard → **CLI Tools → Cline → Apply Config**.
 **CLI mode:**
 
 ```bash
-kilocode --api-base http://localhost:20128/v1 --api-key sk-your-omniroute-key
+kilocode --api-base http://localhost:20128/v1 --api-key sk-ef1d7d97ade794a6-f3f92b-50f68d97
 ```
 
 **VS Code settings:**
@@ -269,7 +269,7 @@ kilocode --api-base http://localhost:20128/v1 --api-key sk-your-omniroute-key
 ```json
 {
   "kilo-code.openAiBaseUrl": "http://localhost:20128/v1",
-  "kilo-code.apiKey": "sk-your-omniroute-key"
+  "kilo-code.apiKey": "sk-ef1d7d97ade794a6-f3f92b-50f68d97"
 }
 ```
 
@@ -287,7 +287,7 @@ models:
     provider: openai
     model: auto
     apiBase: http://localhost:20128/v1
-    apiKey: sk-your-omniroute-key
+    apiKey: sk-ef1d7d97ade794a6-f3f92b-50f68d97
     default: true
 ```
 
@@ -323,7 +323,7 @@ Qwen Code supports OpenAI-compatible API endpoints via environment variables or 
 
 ```bash
 mkdir -p ~/.qwen && cat > ~/.qwen/.env << EOF
-OPENAI_API_KEY="sk-your-omniroute-key"
+OPENAI_API_KEY="sk-ef1d7d97ade794a6-f3f92b-50f68d97"
 OPENAI_BASE_URL="http://localhost:20128/v1"
 OPENAI_MODEL="auto"
 EOF
@@ -337,7 +337,7 @@ EOF
   "security": {
     "auth": {
       "selectedType": "openai",
-      "apiKey": "sk-your-omniroute-key",
+      "apiKey": "sk-ef1d7d97ade794a6-f3f92b-50f68d97",
       "baseUrl": "http://localhost:20128/v1"
     }
   },
@@ -351,7 +351,7 @@ EOF
 
 ```bash
 OPENAI_BASE_URL="http://localhost:20128/v1" \
-OPENAI_API_KEY="sk-your-omniroute-key" \
+OPENAI_API_KEY="sk-ef1d7d97ade794a6-f3f92b-50f68d97" \
 OPENAI_MODEL="auto" \
 qwen
 ```
@@ -396,7 +396,7 @@ Via GUI: **Settings → Models → OpenAI API Key**
   "provider": {
     "type": "openai",
     "baseURL": "http://localhost:20128/v1",
-    "apiKey": "sk-your-omniroute-key",
+    "apiKey": "sk-ef1d7d97ade794a6-f3f92b-50f68d97",
     "model": "claude-sonnet-4-6"
   }
 }
@@ -407,7 +407,7 @@ Via GUI: **Settings → Models → OpenAI API Key**
 #### Amp CLI (Sourcegraph)
 
 ```bash
-export OPENAI_API_KEY="sk-your-omniroute-key"
+export OPENAI_API_KEY="sk-ef1d7d97ade794a6-f3f92b-50f68d97"
 export OPENAI_BASE_URL="http://localhost:20128/v1"
 amp --model "claude-sonnet-4-6"
 
@@ -625,7 +625,7 @@ set -euo pipefail
 # === Edit these ===
 OMNIROUTE_URL="http://localhost:20128/v1"
 OMNIROUTE_ANTHROPIC_URL="http://localhost:20128"
-OMNIROUTE_KEY="sk-your-omniroute-key"
+OMNIROUTE_KEY="sk-ef1d7d97ade794a6-f3f92b-50f68d97"
 # ==================
 
 # 1. Install the external CLIs

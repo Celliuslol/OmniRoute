@@ -2731,6 +2731,25 @@ export const REGISTRY: Record<string, RegistryEntry> = {
       { id: "qwen-large", name: "Qwen Large (Pollinations)" },
       { id: "qwen-vision", name: "Qwen Vision (Pollinations)" },
       { id: "qwen-safety", name: "Qwen Safety (Pollinations)" },
+  ],
+  },
+
+  pekpik: {
+    id: "pekpik-free-llm",
+    alias: "pekpik",
+    format: "openai",
+    executor: "pekpik",
+    baseUrl: "https://aiapiv2.pekpik.com/v1/chat/completions",
+    baseUrls: [
+      "https://aiapiv2.pekpik.com/v1/chat/completions"
+    ],
+    authType: "apikey",
+    authHeader: "bearer",
+    models: [
+      { id: "deepseek-chat", name: "DeepSeek Chat (Pekpik)" },
+      { id: "claude-opus-4-7", name: "Claude Opus 4-7 (Pekpik)" },
+      { id: "gemini-2.5-pro", name: "Gemini 2.5 Pro (Pekpik)" },
+      { id: "smart-chat", name: "Smart Chat (Pekpik)" }
     ],
   },
 

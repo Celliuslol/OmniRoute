@@ -8,8 +8,13 @@ omniroute
 ## INSTALL Commands npm
 
 npm install --include=dev
+npm fund
 npm run build
 npm run start
+
+
+cloudflared tunnel --url http://localhost:20128
+
 
 ## Fix it commands
     Remove-Item -Recurse -Force node_modules

@@ -1,0 +1,2 @@
+import { getDbInstance, rowToCamel } from "./core.ts";
+export interface PekpikKeyRow { id: number; apiKey: string; model: string; status: "active" | "disabled" | "rate_limited" | "expired"; budget: number; rateLimit: number; expiresAt: string | null; lastUsedAt: string | null; failureCount: number; lastError: string | null; heuristicRemainingBudget: number; createdAt: string; updatedAt: string; }

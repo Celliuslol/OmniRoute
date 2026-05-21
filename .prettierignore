@@ -1,3 +1,5 @@
-# .prettierignore
+#.prettierignore
 **/*
 *
+# Add pekpik directory to prevent any formatter interference
+src/lib/pekpik/

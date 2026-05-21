@@ -31,6 +31,7 @@ import { DeepSeekWebWithAutoRefreshExecutor } from "./deepseek-web-with-auto-ref
 import { CopilotWebExecutor } from "./copilot-web.ts";
 import { VeoAIFreeWebExecutor } from "./veoaifree-web.ts";
 import { T3ChatWebExecutor } from "./t3-chat-web.ts";
+import { PekpikExecutor } from "./pekpik.ts";
 
 const executors = {
   antigravity: new AntigravityExecutor(),
@@ -53,6 +54,7 @@ const executors = {
   nlpcloud: new NlpCloudExecutor(),
   petals: new PetalsExecutor(),
   pollinations: new PollinationsExecutor(),
+  pekpik: new PekpikExecutor(),
   pol: new PollinationsExecutor(), // Alias
   "cloudflare-ai": new CloudflareAIExecutor(),
   cf: new CloudflareAIExecutor(), // Alias
@@ -136,3 +138,5 @@ export { VeoAIFreeWebExecutor } from "./veoaifree-web.ts";
 export { DeepSeekWebExecutor } from "./deepseek-web.ts";
 export { DeepSeekWebWithAutoRefreshExecutor } from "./deepseek-web-with-auto-refresh.ts";
 export { T3ChatWebExecutor } from "./t3-chat-web.ts";
+export { PekpikExecutor } from "./pekpik.ts";
+

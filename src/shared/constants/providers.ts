@@ -34,22 +34,32 @@ export const FREE_PROVIDERS = {
     authHint:
       "Uses the same AWS Builder ID or imported refresh-token flow as Kiro, but keeps Amazon Q connections separate.",
   },
-  opencode: {
-    id: "opencode",
-    alias: "oc",
-    name: "OpenCode Free",
-    icon: "terminal",
-    color: "#E87040",
-    textIcon: "OC",
-    website: "https://opencode.ai",
-    noAuth: true,
-    authHint: "No API key required — uses OpenCode's public free endpoint.",
-    freeNote:
-      "No API key required — public OpenCode endpoint with Kimi, GLM, Qwen, MiMo, MiniMax models.",
-    notice: {
-      text: "OpenCode Free uses the public OpenCode endpoint (https://opencode.ai/zen/v1). No signup or API key needed. Rate limits apply.",
-    },
+opencode: {
+  id: "opencode",
+  alias: "oc",
+  name: "OpenCode Free",
+  icon: "terminal",
+  color: "#E87040",
+  textIcon: "OC",
+  website: "https://opencode.ai",
+  noAuth: true,
+  authHint: "No API key required — uses OpenCode's public free endpoint.",
+  freeNote:
+    "No API key required — public OpenCode endpoint with Kimi, GLM, Qwen, MiMo, MiniMax models.",
+  notice: {
+    text: "OpenCode Free uses public OpenCode endpoint (https://opencode.ai/zen/v1). No signup or API key needed. Rate limits apply.",
   },
+// Add Pekpik Free LLM provider entry
+pekpikFreeLLM: {
+  id: "pekpik-free-llm",
+  alias: "pekpik",
+  name: "Pekpik Free LLM",
+  icon: "auto_awesome",
+  color: "#00A67E",
+  freeNote: "Shared free keys rotated daily from GitHub repo",
+  noAuth: true,
+  hasFree: true,
+},
 };
 
 export const FREE_APIKEY_PROVIDER_IDS = new Set(["qoder"]);
